@@ -1,0 +1,39 @@
+/* 공통 스타일 - 컴팩트 버전 */
+.page_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 40px;
+}
+
+.page_header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.page_header h2 {
+    font-size: 32px;
+    color: #000;
+    margin-bottom: 12px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+.page_header .subtitle {
+    font-size: 14px;
+    color: #737373;
+    font-weight: 400;
+}
+
+@media (max-width: 1024px) {
+    .page_container {
+        padding: 40px 24px;
+    }
+
+    .page_header h2 {
+        font-size: 24px;
+    }
+
+    .page_header {
+        margin-bottom: 40px;
+    }
+}

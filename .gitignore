@@ -1,4 +1,62 @@
+# ============================================
+# 그누보드5 테마 개발 템플릿 - .gitignore
+# ============================================
+
+# Claude 작업 폴더
+.claude/
+**/.claude/
+
+# 설정 파일 (민감 정보 포함)
 chat/bot/config.json
 js/config.json
-chat/bot/config.json
-js/config.json
+
+# 캐시 파일
+data/cache/*.php
+data/cache/*.mp3
+data/cache/*.jpg
+data/cache/*.png
+!data/cache/.htaccess
+
+# 임시 파일
+*.tmp
+*.log
+*.bak
+*_old.php
+*_backup.php
+t.php
+
+# 업로드된 파일 (개발 환경에서만)
+data/editor/*
+data/file/*
+data/member/*
+data/member_image/*
+!data/*/index.php
+!data/*/.htaccess
+
+# 세션 파일
+data/session/*
+!data/session/.htaccess
+
+# 비주얼 슬라이더 업로드 이미지
+data/visual_slider/*.jpg
+data/visual_slider/*.png
+data/visual_slider/*.gif
+!data/visual_slider/index.php
+
+# 포인트 선물 플러그인 설정
+data/point_gift_config.json
+
+# 압축 파일
+*.zip
+*.tar.gz
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS 파일
+.DS_Store
+Thumbs.db

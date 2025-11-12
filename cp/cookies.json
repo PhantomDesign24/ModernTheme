@@ -1,0 +1,256 @@
+[
+  {
+    "domain": ".coupang.com",
+    "expiry": 1787962267,
+    "httpOnly": false,
+    "name": "cto_bundle",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "eXNVol9jJTJCJTJGZXVxRUUxQ1RGeCUyQlhSZTBmSzU3WEt6bnA1VGNZc2tWJTJCNlZBdng2Zmgxek5HZ01DV3NrYXBmakUxcTFobFdtcW9jT0l3dnlKeTA5MVdkaVlkR245MjBNUDdpT1NRNEJsUWF1c1hDd3dVUWJUNFc3aDRHWm5CeHVtdDgxeVIxOWxHOENvJTJCOXhmb0IxJTJCV2tZcDdac0ElM0QlM0Q"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1753805429,
+    "httpOnly": false,
+    "name": "bm_sv",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "D24752034EA382653AB14E5185BCC234~YAAQDdojF3j3bFaYAQAA8s+FVhw/6ZxmCyYOULAF1RForR2JbrZjEEdo31iAKq3c2cdY56TJLzyVJl4X1m5X39C8eZq9Gl5ANxdrbW7aLPiE7lDstWTA8YH7FMSMIkI5nK5D93/9Ffdeceg8Fm549U7hugLWFzShCM7yxZ1/poILnmbCWAtY02hv9WqErnCuxhBtLj4wf9D0bobjTkGimBkWzCIQvXwlfOC5hqYtsY09fnVNn7X1cTFekBX78BtgHX4=~1"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1756476666,
+    "httpOnly": true,
+    "name": "bm_s",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "YAAQDdojF3nzbFaYAQAAJ82FVgMDhtmYxH79yc+MKtSbTeHfjUw/4BABfeMuqSdAz82sZNXvAhjvnVfdzix1J6LFk914UuRNhKUibd3R32zXJq+DSwYK/A5lOqldWMuazFtcproJhmRdy80GWQxum0bxT2wwWRzL6gyJFzo0Lyf6MilLTkbBJbdYLcMdO5Nfr5oqED9ozWcZfo1DiBTbz0uPFA3E8Gk+8ygwokWC7IN6PBON1EqG2LjcbffhcVNmKrW4EHosTTFty1l88aLmp7IeC1qpBS9+oELxhvDc1BaS3yKrtRbSdnQ3utGcLAVR8F0H/jrFeALId7HK9aQY7d3TmXB5uyyxiHHKtMKcDjwO8/PdupRciz/oparePM5Bh6GTAe/dWjqzX5BxkTIcABMujkqTPPGRHS1MH18gms0cT6Ev9pMQhbQ4p1bno4rzUHJ1UxuDNVQn1XIYb0P9YuZYyyfcMPrrb/vWjpRGbrH1xl5fJPKSdyziwc7cJqptgbdOqkq9TKzx+ty9C82Kd5n2kn77ZmhhcncngEeTtuqXWcLRmQYxlMVD"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1753800043,
+    "httpOnly": false,
+    "name": "web-session-id",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "1d52d373-a7ef-491e-82eb-c2d2c14d4946"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1753884664,
+    "httpOnly": false,
+    "name": "bm_so",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "658AE9861D3B7844943BE00F33ADB564151F24A7BF6AE2CE2E84311763E5F7A9~YAAQDdojF7TrbFaYAQAArMeFVgRs1+ahSo+uRe6dlLb/7KRi3EwmItyweGZYsRUgRq3F/wgPP0+6piCczlSNlNrktnqTYAQ+i+6CkHqCYOW2WBI+Q9RS468b9A9cjVZzpOnykPbroxI86nnMbahb6iT5MoR0nL8icshM1+tO/XPbniJxB38GD0XsRSxZkoJ285raJoFxyz0pfichPluLegLexoqP8xSiNGlRLOkfR0yi3F0FrOpthLgbyPbm27p5TcHAzTBPeSzv2ImsljDESENOXsEJnA8CWvu9t8pdWT+rU+tZZG1FMLk+DWZo0SpezRnQc3v5dnFnW/dsYZbOpVp+1ZfCso6vjvldIFoP94YfS1p2UNq4XzS6cPrbJogbdx1cGGn94aq/TIC4LziCwbX5GULLL4MXBqtHl0zJQYlf392kccSRbZDdFGCSOeTiQyEuYQRUuFTr+YQgi0l2Jg=="
+  },
+  {
+    "domain": ".www.coupang.com",
+    "expiry": 1756390266,
+    "httpOnly": false,
+    "name": "bm_lso",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "658AE9861D3B7844943BE00F33ADB564151F24A7BF6AE2CE2E84311763E5F7A9~YAAQDdojF7TrbFaYAQAArMeFVgRs1+ahSo+uRe6dlLb/7KRi3EwmItyweGZYsRUgRq3F/wgPP0+6piCczlSNlNrktnqTYAQ+i+6CkHqCYOW2WBI+Q9RS468b9A9cjVZzpOnykPbroxI86nnMbahb6iT5MoR0nL8icshM1+tO/XPbniJxB38GD0XsRSxZkoJ285raJoFxyz0pfichPluLegLexoqP8xSiNGlRLOkfR0yi3F0FrOpthLgbyPbm27p5TcHAzTBPeSzv2ImsljDESENOXsEJnA8CWvu9t8pdWT+rU+tZZG1FMLk+DWZo0SpezRnQc3v5dnFnW/dsYZbOpVp+1ZfCso6vjvldIFoP94YfS1p2UNq4XzS6cPrbJogbdx1cGGn94aq/TIC4LziCwbX5GULLL4MXBqtHl0zJQYlf392kccSRbZDdFGCSOeTiQyEuYQRUuFTr+YQgi0l2Jg==^1753798266277"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1785334245,
+    "httpOnly": false,
+    "name": "_abck",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "321B462DE5AC07271F0577E81E60E8C5~0~YAAQDdojFzKSbFaYAQAA6XqFVg72mFSp3UHK4D2uI5dqu3F/39XsCJpM/O4tEqszrjU0+IZxWjElIKddjDBMhM8MXnzBMwVRbtnO3FJvR2iG/dTzheItYESeMevB+1YssIe4V8fHQfnOVYFYtbLPQJ4UeHdvkvIxDfPEh7QkDcfN/BrxgteOjrSb+Tuf/aMSG49c9R6J628hL49M68CVJk23dYKIjcsi54l7jfp7fDGIZUM9yHNvkmGDmf4MfIQMEQvl5fuLg/oYgkSyAdEPzWkJW4q6ITQd+Rkab6vHBvmcPIXeVUBGosoOPAkMcXbSVGri+vK1pBMnr0AMcdSH5+TdMH8TgWDkYc81uMBR/m+UKWEaq5ihzNwSp4QIYy1qooevLseSCdzR0277IcS5ea1IfzVaJw9O1C37CCLaeOur+uryYGvnvL7NIPc8fEmdOV7v3cWWsm598a1YRXO6wxwtXFA1ju07EsTA3vSz9bxYhQCzpBK08WDunaHamGqs/OU/sjDhkJtKYgGS66z7YMobYHENQmZPzDy5mG47P+W7gwC4Ed2/GKiVixcB7Z5ItPYqVstuf8IV+CzJP6zJ2SZJhnDZBOuDjw7Obgmrqi/erY8zK9tY3s7EoIRs+wmd9SX+Eg==~-1~-1~1753801833"
+  },
+  {
+    "domain": ".coupang.com",
+    "httpOnly": true,
+    "name": "CPUSR_RL",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "14QoFkh3oAohmWig14LVqKvAVV2KnjkeDMhtpankDmuXJadOL%2FmKS98AwmNOBLa3AWj7sjtuIJWN%2F%2BkAKZ%2F5UEgtuqVqoizEhYLC9IRNIfs240FGfjmWTZpLbk1NbrF5XkqV1Yv9g2%2Bvr%2BuObN%2Fj5JQ%3D"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1753800044,
+    "httpOnly": false,
+    "name": "overrideAbTestGroup",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "%5B%5D"
+  },
+  {
+    "domain": ".coupang.com",
+    "httpOnly": true,
+    "name": "CSID",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "DUM_eNx520chtJPCNtm3eJp.5chfmf5hf"
+  },
+  {
+    "domain": ".coupang.com",
+    "httpOnly": false,
+    "name": "ILOGIN",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "Y"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1754230266,
+    "httpOnly": false,
+    "name": "sid",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "0b4de4c8b582444f832a2f5010e37e15db853d08"
+  },
+  {
+    "domain": ".coupang.com",
+    "httpOnly": true,
+    "name": "CT_AT",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjQxZjg3NzdkLTgyNTAtNGYzZC1hNjc0LWMwNzJmYWEyYzI1NyIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsiaHR0cHM6Ly93d3cuY291cGFuZy5jb20iXSwiY2xpZW50X2lkIjoiNGUyZTAyYzgtNzQ1Ni00YmQ0LTljNzUtNWI5OGYyMDU4MzgyIiwiZXhwIjoxNzUzODEyNjQzLCJleHQiOnsiTFNJRCI6ImZmM2I5NzViLTlhYzUtNDhjZS04N2JlLTczMzM5ZDhhNzE1OSIsImZpYXQiOjEuNzUzNzk4MjQzZSswOX0sImlhdCI6MTc1Mzc5ODI0MywiaXNzIjoiaHR0cHM6Ly9tYXV0aC5jb3VwYW5nLmNvbS8iLCJqdGkiOiJhZDk4MWNhZi05MjY4LTQzNmUtYjgwYS1jZGYzZGRjZjE1ZTQiLCJuYmYiOjE3NTM3OTgyNDMsInNjcCI6WyJvcGVuaWQiLCJvZmZsaW5lIiwiY29yZSIsImNvcmUtc2hhcmVkIiwicGF5Il0sInN1YiI6IjEwNTI3MjE1MiJ9.0VinDom-K_h9Yt51VhQi07iTl9f2Df4HSwChX_H-wC2HW9qbrqmGIvqHLTCV1ewx7qmOj_zW18XvVUiCc4ZNsg"
+  },
+  {
+    "domain": ".coupang.com",
+    "httpOnly": true,
+    "name": "CUPT",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "DUM_M1CO3UAQB9LOsFN5QzA5j6GBVEebuD97JRtXq0dQx7c"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1788358266,
+    "httpOnly": false,
+    "name": "PCID",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "17537982269675005857880"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1753812626,
+    "httpOnly": false,
+    "name": "bm_sz",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "F3BC888BFD74E427633CF323AA349A25~YAAQDdojF7brbFaYAQAArMeFVhwyrXCbcSbLB64CdCmFc2d6Mfh5Mifjo93R8sdyMrrF6vZrIKBxnpkXmNwsZHF1d17Kqbkdilqw+IDDlJAEahVu9tUsHycwzBIkkliNlXhrHNdysU7IfNPbncdnrr1hJZ482uaezHDtCoa1ggNvoFO+DWnp1gNcq2FEd7hNr8QfnlZe/C3GYLxps87gWzI68yjHgVF8AokE1gAkuUDn1qdHzwE4u5BPIC991exb0Y1jdUAQ+rtFdjX6ydcSwZ6lUvHsAwXwcN2gau1TE1ZYcUVV9UWXwdR56QfecS5VTMCTVph/IOOv/IXyFAmz59+JNi/Z+r9wWzZqu5JuVyVvxWcVN1Ph0Rfem2Dpim9KLUeiE9UGZA9/yzoh1baxRhI3bghzdYO/aYgh/nhmbwAYMg==~3487797~3551556"
+  },
+  {
+    "domain": ".coupang.com",
+    "httpOnly": true,
+    "name": "CT_LSID",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "dwJKEyqgs-E5IfBhxftOAD3GAql7njcuE8HuwJq5kUs"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1785334266,
+    "httpOnly": false,
+    "name": "member_srl",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "105272152"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1761574266,
+    "httpOnly": false,
+    "name": "_fbp",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "fb.1.1753798229975.30734034186610795"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1788358243,
+    "httpOnly": false,
+    "name": "gd1",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "Y"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1753801827,
+    "httpOnly": true,
+    "name": "bm_ss",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "ab8e18ef4e"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1753805427,
+    "httpOnly": false,
+    "name": "bm_mi",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "BFAD76D25DAEFC17DA8834EC029A1F8F~YAAQFtojF6iwilOYAQAAqjyFVhzIcP4guzRsjRzqryjYFbDw1HIV0IzXBp5ZfN+XprC1+9WdKEip3/dq4oyjupZdI5NM3E88WwkaY6F74NVfgq/tRLp3/E6/0cdXWcavPLvYOqal9Debal0j0FZ6kNtGVQF7akB5IqylEO7BIfsx3SVf4v+qbRggNafVyuaptui0JbLY5xFJxOuwKJCJ7P/T83/h+L6Kxfd+S0Q6MWI6eMsFadRMVzsv5Mxe5N5C897NrMreQdumo90Yan/kq5pi0xmWoNwDv+NK78FLXGbqESKqQKTjFY5YHy9aphLUQNa3jX4uljZ5xDikfVonOWWlQqBqOg==~1"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1753805427,
+    "httpOnly": false,
+    "name": "ak_bmsc",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "B088A9B62654256406AB1EB69A7ED290~000000000000000000000000000000~YAAQ3Yj+eRaD9VSYAQAABEiFVhzSezN3heCc45L0pgAlgXTNEML1mW2DCHwDj29wFRQmZl0aSou33wqZdqN+osFWjQ/HC0hOIF+eMmKEnEPGN32PjivySU12FFSrq+4DF+im4tGtECoZHcNI+qN6FM9npVYD57F4fiiJ3ZFA207q8DSONdvy9qlKk4ZS2KnZvAnFE3AH0goNxLHLhjWLDLvysYDDJRbhK/L4yGAZ9bFoE/Vm3P6yzuFC/ZAZOSMfLrceqW9qedjwgXtRWLG490Dt4BC0B4oca69a3SfKstgWzMMmRbSLgSCRo+PB0hnWrJKQpAea3q4ILAnkVjmB6UN5gS7tsZMtQ/juj1WO/jUX4jnOWOHPSZ5SN3DX3C4GPmdQhG1DWspHs4kLAnmd7JDV5XllD8b6ISgdDMkphscbPlaJtFOkk9gChKK5Ff97AsxJw0y2lccqykHTIHbej/CJIMfwwIR43l6tuOLG4T7smvXoMP+GpQrSfA=="
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1756390266,
+    "httpOnly": false,
+    "name": "x-coupang-accept-language",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "ko-KR"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1788358232,
+    "httpOnly": true,
+    "name": "MARKETID",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "17537982269675005857880"
+  },
+  {
+    "domain": ".coupang.com",
+    "expiry": 1785334229,
+    "httpOnly": false,
+    "name": "x-coupang-target-market",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "KR"
+  }
+]
