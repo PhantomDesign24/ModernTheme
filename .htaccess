@@ -1,0 +1,20 @@
+# 그누보드5 기본 설정
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# 짧은 글 주소 (Short URL)
+RewriteRule ^page/([a-zA-Z0-9_-]+)$ theme/modern/page_router.php?page=$1 [L,QSA]
+
+# 디렉토리 인덱스 차단
+Options -Indexes
+
+# UTF-8 인코딩
+AddDefaultCharset UTF-8
+
+# PHP 보안 설정
+<IfModule mod_php7.c>
+    php_flag display_errors Off
+    php_flag log_errors On
+</IfModule>
+</IfModule>
